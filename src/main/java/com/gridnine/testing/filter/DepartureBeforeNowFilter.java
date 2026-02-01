@@ -1,0 +1,13 @@
+package com.gridnine.testing.filter;
+
+
+import com.gridnine.testing.util.Flight;
+
+import java.time.LocalDateTime;
+
+public class DepartureBeforeNowFilter implements FlightFilter {
+    @Override
+    public boolean test(Flight flight) {
+        return flight.getSegments().stream().noneMatch(segment -> segment.getDepartureDate().isBefore(LocalDateTime.now()));
+    }
+}
