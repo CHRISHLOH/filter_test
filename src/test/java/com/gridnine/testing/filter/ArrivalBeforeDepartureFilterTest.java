@@ -1,7 +1,7 @@
 package com.gridnine.testing.filter;
 
-import com.gridnine.testing.util.Flight;
-import com.gridnine.testing.util.Segment;
+import com.gridnine.testing.model.Flight;
+import com.gridnine.testing.model.Segment;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 

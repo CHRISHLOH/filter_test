@@ -1,6 +1,6 @@
 package com.gridnine.testing.filter;
 
-import com.gridnine.testing.util.Flight;
+import com.gridnine.testing.model.Flight;
 
 public class ArrivalBeforeDepartureFilter implements FlightFilter {
     @Override

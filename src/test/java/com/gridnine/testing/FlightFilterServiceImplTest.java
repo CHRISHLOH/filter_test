@@ -5,8 +5,8 @@ import com.gridnine.testing.filter.DepartureBeforeNowFilter;
 import com.gridnine.testing.filter.FlightFilter;
 import com.gridnine.testing.filter.GroundTimeExceedsTwoHoursFilter;
 import com.gridnine.testing.service.FlightFilterServiceImpl;
-import com.gridnine.testing.util.Flight;
-import com.gridnine.testing.util.Segment;
+import com.gridnine.testing.model.Flight;
+import com.gridnine.testing.model.Segment;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 

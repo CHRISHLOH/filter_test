@@ -1,4 +1,4 @@
-package com.gridnine.testing.util;
+package com.gridnine.testing.model;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;

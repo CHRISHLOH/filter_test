@@ -5,7 +5,7 @@ import com.gridnine.testing.filter.DepartureBeforeNowFilter;
 import com.gridnine.testing.filter.FlightFilter;
 import com.gridnine.testing.filter.GroundTimeExceedsTwoHoursFilter;
 import com.gridnine.testing.service.FlightFilterServiceImpl;
-import com.gridnine.testing.util.Flight;
+import com.gridnine.testing.model.Flight;
 import com.gridnine.testing.util.FlightBuilder;
 
 import java.util.List;

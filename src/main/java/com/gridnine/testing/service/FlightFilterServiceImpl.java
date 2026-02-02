@@ -1,7 +1,7 @@
 package com.gridnine.testing.service;
 
 import com.gridnine.testing.filter.FlightFilter;
-import com.gridnine.testing.util.Flight;
+import com.gridnine.testing.model.Flight;
 
 import java.util.List;
 
