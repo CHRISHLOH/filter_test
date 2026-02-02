@@ -16,7 +16,7 @@ public class Main {
 
         FlightFilter arrivalBeforeDepartureFilter = new ArrivalBeforeDepartureFilter();
         FlightFilter departureBeforeNowFilter = new DepartureBeforeNowFilter();
-        FlightFilter GroundTimeFilter = new GroundTimeExceedsTwoHoursFilter();
+        FlightFilter groundTimeFilter = new GroundTimeExceedsTwoHoursFilter();
 
         FlightFilterServiceImpl filterService = new FlightFilterServiceImpl();
 
@@ -29,7 +29,7 @@ public class Main {
         result2.forEach(System.out::println);
         System.out.println("--------------------------------------");
         System.out.println("Проверка 3");
-        List<Flight> result3 = filterService.filterFlights(flights, GroundTimeFilter);
+        List<Flight> result3 = filterService.filterFlights(flights, groundTimeFilter);
         result3.forEach(System.out::println);
 
     }
